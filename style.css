@@ -376,20 +376,16 @@ footer {
 @media screen and (max-width: 768px) {
 
     /* Change two columns into one */
-
     body {
         grid-template-columns: 1fr;
     }
 
     /* Sidebar becomes the top section */
-
     .sidebar {
         position: static;
         height: auto;
-
-        padding: 35px 25px;
-        gap: 30px;
-
+        padding: 35px 25px 20px;
+        gap: 20px;
         border-right: none;
     }
 
@@ -397,40 +393,40 @@ footer {
         font-size: 32px;
     }
 
-    /* Navigation becomes horizontal */
+    .profil p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
 
+    /* Hide desktop navigation */
     .navigation {
-        flex-direction: row;
-        flex-wrap: wrap;
-        gap: 18px;
-    }
-
-    .navigation a {
-        font-size: 11px;
-    }
-
-    .navigation a::before {
         display: none;
     }
 
     /* Social links */
-
     .social-links {
-    gap: 20px;
-}
-  .project-item {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 18px;
-  }
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
 
-  .project-video {
-    flex: none;
-    width: 100%;
-  }
+    /* Projects: video first, description underneath */
+    .project-item {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+
+    .project-video {
+        flex: none;
+        width: 100%;
+    }
+
+    .project-info {
+        width: 100%;
+    }
 
     /* Main content */
-
     .content {
         padding: 25px;
     }
@@ -454,30 +450,38 @@ footer {
 }
 
 
-/* 10. SMALL PHONES */
-
+/* SMALL PHONES */
 @media screen and (max-width: 420px) {
 
     .sidebar {
-        padding: 25px 20px;
+        padding: 25px 20px 18px;
     }
 
     .profil h1 {
         font-size: 28px;
     }
 
-    .navigation {
-        gap: 14px;
+    .profil p {
+        font-size: 13px;
     }
 
-    .navigation a {
-        font-size: 10px;
+    .social-links {
+        gap: 16px;
     }
 
     .content {
         padding: 20px;
     }
+
+    .content section {
+        padding: 28px 0;
+    }
+
+    .project-item {
+        gap: 12px;
+    }
 }
+
 
 /* Reveal animation */
 
