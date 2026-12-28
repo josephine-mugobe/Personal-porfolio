@@ -441,11 +441,33 @@ footer {
     }
 
     #technical-skills {
-        overflow-x: auto;
+        width: 100%;
+        overflow-x: hidden;
     }
 
     #technical-skills table {
-        min-width: 450px;
+        width: 100%;
+        min-width: 0;
+        table-layout: fixed;
+    }
+
+    #technical-skills th,
+    #technical-skills td {
+        padding: 10px 8px;
+        font-size: 12px;
+        overflow-wrap: break-word;
+        word-break: normal;
+        white-space: normal;
+    }
+
+    #technical-skills th:first-child,
+    #technical-skills td:first-child {
+        width: 38%;
+    }
+
+    #technical-skills th:last-child,
+    #technical-skills td:last-child {
+        width: 62%;
     }
 }
 
